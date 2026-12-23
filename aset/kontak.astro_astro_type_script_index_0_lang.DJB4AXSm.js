@@ -1,0 +1,2 @@
+import{n as e}from"./situs.DgexMzn5.js";var t=document.querySelector(`[data-tulis]`),n=t.querySelector(`[data-kirim]`),r=()=>{let r=new FormData(t),i=String(r.get(`nama`)||``).trim(),a=String(r.get(`repot`)||``).trim();n.href=e([`Halo Ruftech${i?`, saya ${i}`:``}.`,`Usaha saya: ${r.get(`usaha`)}.`,a?`Yang sering bikin repot: ${a}`:``,`Boleh konsultasi?`].filter(Boolean).join(`
+`))};t.addEventListener(`input`,r),r();
